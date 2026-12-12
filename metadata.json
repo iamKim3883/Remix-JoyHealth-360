@@ -1,0 +1,10 @@
+{
+  "name": "Remix JOYHEALTHY 360 ",
+  "description": "Nền tảng đồng hành cùng toàn thể học sinh trường Học Đường Khỏe Mạnh trong năm học 2026–2027, giúp các bạn tự theo dõi thói quen, bảo vệ giấc ngủ, dinh dưỡng và tinh thần lành mạnh mà không tạo áp lực thi đua hay chẩn đoán bệnh lý. ",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
